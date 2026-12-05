@@ -1,28 +1,5 @@
 [
   {
-    "timestamp": "2026-10-05T13:13:14.307537+00:00",
-    "channels": {
-      "Rapid Fire Five": {
-        "title": "Rapid Fire Five",
-        "subscribers": 18,
-        "views": 13597,
-        "videos": 164
-      },
-      "Born Today": {
-        "title": "Born Today",
-        "subscribers": 19,
-        "views": 7822,
-        "videos": 165
-      },
-      "Daily History": {
-        "title": "World-Daily-History",
-        "subscribers": 20,
-        "views": 4911,
-        "videos": 157
-      }
-    }
-  },
-  {
     "timestamp": "2026-10-06T12:32:12.809016+00:00",
     "channels": {
       "Rapid Fire Five": {
@@ -1358,6 +1335,29 @@
   },
   {
     "timestamp": "2026-12-04T06:40:13.738457+00:00",
+    "channels": {
+      "Rapid Fire Five": {
+        "title": "Rapid Fire Five",
+        "subscribers": 20,
+        "views": 14516,
+        "videos": 192
+      },
+      "Born Today": {
+        "title": "Born Today",
+        "subscribers": 25,
+        "views": 9865,
+        "videos": 193
+      },
+      "Daily History": {
+        "title": "World-Daily-History",
+        "subscribers": 26,
+        "views": 6811,
+        "videos": 185
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-05T14:58:55.576867+00:00",
     "channels": {
       "Rapid Fire Five": {
         "title": "Rapid Fire Five",
